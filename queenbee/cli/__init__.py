@@ -65,7 +65,7 @@ def main(ctx):
 @main.command('viz')
 def viz():
     """check queenbee is flying"""
-    click.echo("""
+    click.echo(r"""
 
                                        .' '.            __
   viiiiiiiiiiiiizzzzzzzzz!  . .        .   .           (__\_
